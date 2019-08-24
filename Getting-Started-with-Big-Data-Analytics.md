@@ -1,0 +1,11 @@
+"Getting Started with Big Data Analytics" will not be easy if we couldn't understand the things we need to learn .Simply according to my views it is a combination of 
+* Little bit of coding
+* statistics
+* mathematics 
+* & data sources 
+
+Now  we know what we need to learn in-order to deal with big data analytics. I think in the initial stage we need to have a clear clarity on statistics here what I am doing is simply creating a free resource pool from the existing web resources to help students who need to "Getting Started with Big Data".
+
+For memorizing and polishing up my statistical knowledge I have used below YouTube video 
+* 
+https://www.youtube.com/watch?v=74oUwKezFho
