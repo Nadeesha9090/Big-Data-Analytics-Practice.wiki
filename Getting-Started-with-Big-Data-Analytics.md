@@ -9,3 +9,6 @@ Now  we know what we need to learn in-order to deal with big data analytics. I t
 For memorizing and polishing up my statistical knowledge I have used below YouTube video 
 * 
 https://www.youtube.com/watch?v=74oUwKezFho
+
+
+[Maths Tutorial: Question on Data Transformations (statistics)](https://www.youtube.com/watch?v=EJ6EhfenqNs)
