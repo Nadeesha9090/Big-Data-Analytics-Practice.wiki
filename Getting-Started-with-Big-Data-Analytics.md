@@ -6,7 +6,7 @@
 
 Now  we know what we need to learn in-order to deal with big data analytics. I think in the initial stage we need to have a clear clarity on statistics; here what I am doing is simply creating a free resource pool from the existing web resources to help students who need to "Getting Started with Big Data Analytics".
 
-For memorizing and polishing up my statistical knowledge I have used below YouTube video 
+For memorizing and polishing up my statistical knowledge I have used below YouTube videos 
 https://www.youtube.com/watch?v=74oUwKezFho
 
 [Skewness - Right, Left & Symmetric Distribution - Mean, Median, & Mode With Boxplots - Statistics](https://www.youtube.com/watch?v=U0NZu6f5TMI)
